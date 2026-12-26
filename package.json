@@ -1,0 +1,11 @@
+{
+  "name": "dsh-terra-boss",
+  "version": "0.1.0-rc.2",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "exports": {".": "./boss145/agent.js", "./package.json": "./package.json"},
+  "scripts": {"test": "node boss145/command.test.js"},
+  "peerDependencies": {"@deepseek-ai/dsh-tools": ">=0.2.0-rc.1"},
+  "dsh": {"bundle":{"patch":"cordis.patch.yml"},"engines":{"dsh":">=0.2.0-rc.1"}}
+}

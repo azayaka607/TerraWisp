@@ -1,0 +1,20 @@
+{
+  "king": "0 TEST king 50 100 3 19\n0 RUN pid=1 hold=False\n1 START master=True hp=400\n3269 END won=True p1=False dead=False hits=0 min=400 hp=400 remaining=0 ticks=3268 shots=91 pots=25\n",
+  "eye": "0 TEST eye 4 237 5 19\n0 RUN pid=1 hold=False\n1 START master=True hp=400\n2711 END won=True p1=False dead=False hits=4 min=360 hp=362 remaining=0 ticks=2710 shots=80 pots=25\n",
+  "brain": "0 TEST brain 266 135 5 19\n0 RUN pid=1 hold=False\n1 START master=True hp=400\n3005 END won=True p1=False dead=False hits=0 min=400 hp=400 remaining=0 ticks=3004 shots=61 pots=25\n",
+  "worm": "0 TEST worm 13 237 2 15\n0 RUN pid=1 hold=False\n1 START master=True hp=400\n4571 END won=True p1=False dead=False hits=0 min=400 hp=400 remaining=0 ticks=4570 shots=152 pots=25\n",
+  "bee": "0 TEST bee 222 371 2 14\n0 RUN pid=1 hold=False\n1 START master=True hp=400\n4606 END won=True p1=False dead=False hits=0 min=400 hp=400 remaining=0 ticks=4605 shots=120 pots=25\n",
+  "skel": "0 TEST skel 35 237 5 17\n0 RUN pid=1 hold=False\n1 START master=True hp=400\n2347 END won=True p1=False dead=False hits=0 min=400 hp=400 remaining=0 ticks=2346 shots=187 pots=0\n",
+  "wall": "0 TEST wall 113 135 1 12\n0 RUN pid=1 hold=False\n1 START master=True hp=400\n2027 END won=True p1=False dead=False hits=0 min=400 hp=400 remaining=0 ticks=2026 shots=150 pots=0\n",
+  "queen": "0 TEST queen 657 244 1 19\n0 RUN pid=1 hold=False\n1 START master=True hp=480\n4759 END won=True p1=False dead=False hits=0 min=480 hp=480 remaining=0 ticks=4758 shots=126 pots=0\n",
+  "destroyer_circuit": "0 TEST destroyer 134 329 3 16\n0 RUN pid=1 hold=False\n1 START master=True hp=480\n50 END won=True p1=False dead=False hits=0 min=480 hp=480 remaining=0 ticks=49 shots=0 pots=40\n",
+  "destroyer_mage": "0 TEST destroyer 134 135 3 16\n0 RUN pid=1 hold=False\n1 START master=True hp=480\n3574 END won=False p1=False dead=True hits=11 min=0 hp=0 remaining=21662 ticks=3573 shots=538 pots=40\n",
+  "twins": "0 TEST twins 126 171 5 16\n0 RUN pid=1 hold=False\n1 START master=True hp=480\n6320 END won=True p1=False dead=False hits=0 min=480 hp=480 remaining=0 ticks=6319 shots=13 pots=53\n",
+  "prime": "0 TEST prime 127 144 4 16\n0 RUN pid=1 hold=False\n1 START master=True hp=600\n3678 END won=True p1=False dead=False hits=0 min=600 hp=600 remaining=0 ticks=3677 shots=142 pots=93\n",
+  "duke": "0 TEST duke 370 156 5 34\n0 RUN pid=1 hold=False\n1 START master=True hp=480\n10617 END won=True p1=False dead=False hits=0 min=480 hp=480 remaining=0 ticks=10616 shots=105 pots=60\n",
+  "plant": "0 TEST plant 262 153 4 16\n0 RUN pid=1 hold=False\n1 START master=True hp=600\n2976 END won=True p1=False dead=False hits=0 min=600 hp=600 remaining=0 ticks=2975 shots=64 pots=95\n",
+  "golem": "0 TEST golem 245 156 4 16\n0 RUN pid=1 hold=False\n1 START master=True hp=600\n3536 END won=True p1=False dead=False hits=0 min=600 hp=600 remaining=0 ticks=3535 shots=129 pots=98\n",
+  "cultist": "0 TEST cultist 439 159 4 16\n0 RUN pid=1 hold=False\n1 START master=True hp=600\n1299 END won=True p1=False dead=False hits=0 min=600 hp=600 remaining=0 ticks=1298 shots=221 pots=100\n",
+  "empress": "0 TEST empress 636 172 4 16\n0 RUN pid=1 hold=False\n1 START master=True hp=600\n3113 END won=True p1=False dead=False hits=0 min=600 hp=600 remaining=0 ticks=3112 shots=189 pots=93\n",
+  "moon": "0 TEST moon 398 172 4 16\n0 RUN pid=1 hold=False\n1 START master=True hp=600\n7114 END won=True p1=False dead=False hits=0 min=600 hp=600 remaining=0 ticks=7113 shots=473 pots=89\n"
+}

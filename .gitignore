@@ -1,0 +1,13 @@
+.local/
+node_modules/
+.env*
+*.plr
+*.tplr
+*.wld
+*.twld
+*.bak
+*.log
+*.tmod
+*.dll
+*.exe
+*.zip

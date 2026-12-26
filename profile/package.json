@@ -1,0 +1,5 @@
+{
+  "name": "dsh-profile-terra-boss",
+  "private": true,
+  "dsh": { "profile": { "bundles": ["@deepseek-ai/dsh-base", "dsh-terra-boss"] } }
+}
